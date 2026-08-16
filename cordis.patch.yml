@@ -1,0 +1,12 @@
+# dsh-read-tokens bundle patch: one insert row registering the plugin.
+# Defaults (threshold, refresh intervals, look-back days) live in lib/index.js;
+# override any of them here through the row's `config`:
+#
+#   - insert:
+#       - id: read-tokens
+#         name: dsh-read-tokens
+#         config:
+#           threshold: 5
+- insert:
+    - id: read-tokens
+      name: dsh-read-tokens
